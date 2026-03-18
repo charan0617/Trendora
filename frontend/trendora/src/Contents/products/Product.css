@@ -1,0 +1,115 @@
+body {
+  background-color: #F5E6DA; /* soft beige to match peachpuff */
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(to right, peachpuff,  rgb(21, 21, 21));
+  color: white;
+}
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+}
+
+.hero-subtitle {
+  font-size: 1.25rem;
+  font-weight: 400;
+  margin-bottom: 30px;
+  color: #f1f1f1;
+}
+
+.hero-btn {
+  background-color: #fff;
+  color: #1A5E4B;
+  font-size: 1.1rem;
+  font-weight: 600;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.hero-btn:hover {
+  background-color: rgb(21, 21, 21);
+  color: #fff;
+  transform: translateY(-3px);
+}
+
+
+.product-box {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.productlist {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 items per row */
+  gap: 1.5rem;
+}
+
+.listitems {
+  background: #ffffff;
+  padding: 1rem;
+  border-radius: 10px;
+  text-align: center;
+  transition: transform 0.2s ease-in-out;
+}
+
+h3{
+    color: rgb(0, 0, 0);
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+p{
+    color: rgb(0, 0, 0);
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+
+.listitems:hover {
+  transform: translateY(-5px);
+}
+
+.item-img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.productlist {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 products in a row */
+  gap: 1.5rem;
+}
+
+@media (max-width: 1024px) {
+  .productlist {
+    grid-template-columns: repeat(3, 1fr); /* 3 per row on tablet */
+  }
+}
+
+@media (max-width: 768px) {
+  .productlist {
+    grid-template-columns: repeat(2, 1fr); /* 2 per row on mobile */
+  }
+}
+
+@media (max-width: 480px) {
+  .productlist {
+    grid-template-columns: 1fr; /* single product per row on very small */
+  }
+}
+

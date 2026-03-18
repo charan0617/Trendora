@@ -1,0 +1,97 @@
+.footer {
+  background-color: rgb(21, 21, 21); /* dark footer */
+  color: #fff;
+  padding: 40px 20px 20px;
+  
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: peachpuff; /* gold accent */
+}
+
+.footer-section p{
+  color:  #ddd;
+}
+
+.footer-section h3 {
+  margin-bottom: 15px;
+  font-size: 18px;
+  color: peachpuff;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 8px;
+}
+
+.footer-section ul li a {
+  text-decoration: none;
+  color: #ddd;
+  transition: color 0.3s ease;
+}
+
+.footer-section ul li a:hover {
+  color: peachpuff;
+}
+
+.social-icons a {
+  font-size: 20px;
+  margin-right: 15px;
+  color: #ddd;
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: peachpuff;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  border-top: 1px solid #333;
+  padding-top: 15px;
+}
+
+.footer-bottom p{
+  color:  #ddd;
+}
+
+@media (max-width: 1024px) {
+  .footer {
+    padding: 2rem;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer {
+    font-size: 14px;
+  }
+
+  .footer-icons {
+    gap: 0.5rem;
+  }
+}
